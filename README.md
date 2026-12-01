@@ -36,13 +36,13 @@ I'm constantly exploring new technologies, improving my engineering skills, and 
 ## Technology Stack
 
 ### Backend Development
-![Node.js](https://skillicons.dev/icons?i=nodejs,ts,js,python,express,nestjs,fastify)
+![Node.js](https://skillicons.dev/icons?i=nodejs,ts,js,python,dotnet,cs)
 
 ### Databases & Data Management
 ![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma)
 
 ### Infrastructure & DevOps
-![Infrastructure](https://skillicons.dev/icons?i=docker,kubernetes,linux,bash,nginx,githubactions)
+![Infrastructure](https://skillicons.dev/icons?i=docker,kubernetes,linux,windows,bash,nginx,githubactions)
 
 ### Development Tools
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode)
