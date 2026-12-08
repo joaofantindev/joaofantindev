@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fantin | Agentes, arquitetura e nuvem</title>
-<meta name="description" content="Engenheiro de IA e de produto: agentes, harnesses, RAG, arquitetura moderna e infraestrutura em nuvem.">
-<meta name="author" content="Fantin Dev Sec">
+<title>João Pedro Fantin | SysAdmin, firmware e Rails</title>
+<meta name="description" content="SysAdmin com foco em firmware (C++ e Python) e Ruby on Rails. Servidores, redes, sistemas embarcados e aplicações web. Barra Bonita, SP.">
+<meta name="author" content="João Pedro Fantin">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://joaofantindev.github.io/joaofantindev/">
 <link rel="icon" href="images/favicon.jpeg" type="image/jpeg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Fantin | Agentes, arquitetura e nuvem">
-<meta property="og:description" content="Sistemas nativos de IA e a infraestrutura que os mantém no ar.">
+<meta property="og:title" content="João Pedro Fantin | SysAdmin, firmware e Rails">
+<meta property="og:description" content="Servidores e redes, firmware em C++ e Python, aplicações em Ruby on Rails.">
 <meta property="og:url" content="https://joaofantindev.github.io/joaofantindev/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Hanken+Grotesk:wght@400;500;600&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Fantin Dev Sec","url":"https://joaofantindev.github.io/joaofantindev/","jobTitle":"Engenheiro de IA e de produto","sameAs":["https://github.com/joaofantindev","https://www.linkedin.com/in/joao-pedro-70b08b318/"],"knowsAbout":["Agentes de IA","RAG","LLMOps","Arquitetura de software","Cloud","Kubernetes","Terraform",".NET","Java"]}
+{"@context":"https://schema.org","@type":"Person","name":"João Pedro Fantin","url":"https://joaofantindev.github.io/joaofantindev/","jobTitle":"Administrador de sistemas e desenvolvedor","address":{"@type":"PostalAddress","addressLocality":"Barra Bonita","addressRegion":"SP","addressCountry":"BR"},"sameAs":["https://github.com/joaofantindev","https://www.linkedin.com/in/joao-pedro-70b08b318/"],"knowsAbout":["Administração de sistemas","Linux","Windows Server","Redes","Firmware","C++","Python","Ruby on Rails","PostgreSQL"]}
 </script>
 <style>
-:root{--bg:#000;--tx:#f2f2f0;--mut:#9b9b9b;--line:#2b2b2b;--g:#a6f59b;--d:'Archivo','Arial Black',sans-serif;--b:'Hanken Grotesk',system-ui,sans-serif;--m:'Martian Mono',ui-monospace,monospace}
+:root{--bg:#000;--tx:#f2f2f0;--mut:#9b9b9b;--line:#2b2b2b;--g:#ff2e2e;--d:'Archivo','Arial Black',sans-serif;--b:'Hanken Grotesk',system-ui,sans-serif;--m:'Martian Mono',ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;color-scheme:dark}
 body{background:var(--bg);color:var(--tx);font:400 1.0625rem/1.6 var(--b);-webkit-font-smoothing:antialiased}
@@ -78,6 +78,31 @@ footer{border-top:1px solid var(--tx);padding-top:28px}
 .fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:20px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:.88rem;color:var(--mut)}
 .fb a:hover{color:var(--g)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.item small{display:block;font:500 .72rem var(--m);color:var(--mut);margin-bottom:6px}
+.t{font:500 .75rem var(--m);color:var(--mut);margin-top:6px}
+.hv:hover{background:var(--g);color:#000}
+.hv:hover p,.hv:hover small,.hv:hover .tags,.hv:hover .t,.hv:hover span{color:#000}
+.btn.s{margin-top:32px}
+#sc{display:block;width:100%;height:210px;margin-top:40px;border:1px solid var(--line)}
+.fld{display:flex;align-items:center;gap:12px;margin-top:14px;font:500 .75rem var(--m);color:var(--mut)}
+.fld input,.pr input{background:none;border:0;border-bottom:1px solid var(--g);color:var(--tx);font:500 .95rem var(--m);padding:6px 2px;min-width:0;caret-color:var(--g)}
+.fld input{width:14ch;text-transform:uppercase}
+.term{margin-top:40px;border:1px solid var(--g);background:rgba(255,46,46,.05);font:400 .84rem/1.65 var(--m)}
+.tb{padding:8px 14px;border-bottom:1px solid var(--g);color:var(--g);font-size:.72rem}
+#out{height:340px;overflow:auto;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+#out .c{color:var(--g)}
+.pr{display:flex;align-items:center;gap:10px;padding:0 14px 14px;color:var(--g)}
+.pr input{flex:1;border-bottom-color:var(--line);font-size:.84rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button{font:500 .75rem var(--m);color:var(--tx);background:none;border:1px solid var(--line);padding:8px 14px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chips button:hover{background:var(--g);border-color:var(--g);color:#000}
+.rp{display:grid;grid-template-columns:1fr 1.6fr auto;gap:6px 28px;align-items:baseline;padding:20px 8px;border-bottom:1px solid var(--line);transition:background .15s,color .15s}
+.rp b{font:600 1.15rem var(--d)}
+.rp span,.rp small{color:var(--mut)}
+.rp small{font:500 .72rem var(--m);margin:0;text-align:right}
+#rps{margin-top:44px;border-top:1px solid var(--line)}
+#rpm{padding:20px 8px;color:var(--mut);border-bottom:1px solid var(--line)}
+@media(max-width:720px){.rp{grid-template-columns:1fr}.rp small{text-align:left}}
 </style>
 </head>
 <body>
@@ -85,11 +110,12 @@ footer{border-top:1px solid var(--tx);padding-top:28px}
 
 <header>
   <div class="wrap hd">
-    <a class="brand" href="#inicio" aria-label="Fantin, início">Fantin</a>
+    <a class="brand" href="#inicio" aria-label="João Pedro Fantin, início">Fantin</a>
     <nav aria-label="Principal">
-      <a href="#foco">Foco</a>
-      <a href="#arquitetura">Arquitetura</a>
-      <a href="#principios">Princípios</a>
+      <a href="#areas">Áreas</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#codigo">Código</a>
+      <a href="#formacao">Formação</a>
       <a href="#contato">Contato</a>
     </nav>
   </div>
@@ -99,59 +125,98 @@ footer{border-top:1px solid var(--tx);padding-top:28px}
   <section class="hero" id="inicio">
     <canvas id="tn" aria-hidden="true"></canvas>
     <div class="wrap hc">
-      <h1>Agentes, arquitetura e nuvem.</h1>
-      <p class="sub">Engenheiro de IA e de produto. Construo sistemas nativos de IA e a infraestrutura que os mantém no ar.</p>
+      <h1>SysAdmin, firmware e Rails.</h1>
+      <p class="sub">Técnico em Desenvolvimento de Sistemas. Cuido de servidores e redes, escrevo código perto do hardware e construo aplicações web.</p>
       <div class="cta">
-        <a class="btn p" href="#arquitetura">Ver a arquitetura</a>
+        <a class="btn p" href="#terminal">Abrir o terminal</a>
         <a class="btn" href="#contato">Falar comigo</a>
       </div>
     </div>
     <div class="wrap" style="position:relative">
       <dl class="meta">
-        <div><dt>função</dt><dd>AI engineer e product engineer</dd></div>
-        <div><dt>foco</dt><dd>Agentes, harnesses e RAG</dd></div>
-        <div><dt>base</dt><dd>.NET, Java e cloud</dd></div>
+        <div><dt>infra</dt><dd>Linux, Windows Server e redes</dd></div>
+        <div><dt>firmware</dt><dd>C++ e Python</dd></div>
+        <div><dt>web</dt><dd>Ruby on Rails e PostgreSQL</dd></div>
       </dl>
     </div>
   </section>
 
   <div class="wrap">
-    <section class="row" id="foco">
-      <p class="lab">Foco</p>
+    <section class="row" id="areas">
+      <p class="lab">Áreas</p>
       <div class="bd">
-        <h2>Do protótipo ao sistema que roda todo dia.</h2>
-        <p class="lead">Um bom modelo não basta. O que decide se uma solução de IA funciona é o sistema em volta: contexto, ferramentas, avaliação, custo e operação.</p>
+        <h2>Da rede ao microcontrolador.</h2>
+        <p class="lead">Três frentes que se encontram no mesmo lugar: sistemas que precisam funcionar o tempo todo e ser fáceis de diagnosticar quando não funcionam.</p>
         <div class="list">
-          <div class="item"><h3>Engenharia AI-native</h3><p>O produto já nasce com IA no centro: fluxos que tratam o modelo como componente, com fallback, streaming e controle humano onde importa.</p></div>
-          <div class="item"><h3>Agent harnesses</h3><p>O laço de tool-use, a memória, as permissões e os limites que transformam um modelo em um agente confiável. Inclui MCP e ferramentas sob medida.</p></div>
-          <div class="item"><h3>Product engineering</h3><p>Do problema ao deploy: back-end em .NET e Java, APIs, dados em SQL e a interface que o usuário realmente usa.</p></div>
+          <article class="item hv"><div><small>sysadmin</small><h3>Servidores e redes</h3></div><div><p>Manutenção preventiva e corretiva, verificação de conectividade, análise de tráfego e diagnóstico de falhas em Linux e Windows Server.</p><ul class="tags"><li>Linux</li><li>Windows Server</li><li>DNS</li><li>proxy</li><li>firewall</li><li>análise de tráfego</li><li>SOC</li><li>Docker</li></ul></div></article>
+          <article class="item hv"><div><small>firmware</small><h3>Código perto do hardware</h3></div><div><p>C++ e Python para sistemas embarcados: leitura de sensores, comunicação serial e rotinas enxutas e previsíveis.</p><ul class="tags"><li>C++</li><li>Python</li><li>GPIO</li><li>UART</li><li>I2C</li><li>SPI</li><li>microcontroladores</li></ul></div></article>
+          <article class="item hv"><div><small>rails</small><h3>Aplicações em Ruby on Rails</h3></div><div><p>Convenção sobre configuração: MVC, Active Record e PostgreSQL para levar uma ideia ao ar com poucas peças.</p><ul class="tags"><li>Ruby</li><li>Rails</li><li>Active Record</li><li>PostgreSQL</li><li>REST</li><li>Git</li></ul></div></article>
+          <article class="item hv"><div><small>base</small><h3>Formação em desenvolvimento</h3></div><div><p>Automações e consultas a bancos de dados em C# e Java, com controle de acesso e proteção de dados.</p><ul class="tags"><li>C#</li><li>.NET</li><li>Java</li><li>SQL Server</li><li>PostgreSQL</li><li>GitHub</li></ul></div></article>
         </div>
       </div>
     </section>
 
-    <section class="row" id="arquitetura">
-      <p class="lab">Arquitetura</p>
+    <section class="row" id="firmware">
+      <p class="lab">Firmware</p>
       <div class="bd">
-        <h2>Uma requisição atravessa cinco camadas.</h2>
-        <p class="lead">Da interface à plataforma, cada camada tem uma responsabilidade clara e pode ser trocada sem derrubar as outras.</p>
+        <h2>Todo byte vira uma sequência de pulsos.</h2>
+        <p class="lead">Digite um texto e veja como ele sai por uma linha serial UART 8N1: um bit de início, oito de dados (o menos significativo primeiro) e um de parada.</p>
+        <canvas id="sc" role="img" aria-label="Forma de onda UART do texto digitado"></canvas>
+        <label class="fld">texto <input id="sctx" value="FANTIN" maxlength="10" autocomplete="off" spellcheck="false"></label>
+      </div>
+    </section>
+
+    <section class="row" id="terminal">
+      <p class="lab">Terminal</p>
+      <div class="bd">
+        <h2>Pergunte ao terminal.</h2>
+        <p class="lead">Digite um comando ou toque em um deles. Em caso de dúvida, help.</p>
+        <div class="term">
+          <div class="tb">fantin@portfolio: ~</div>
+          <div id="out" role="log" aria-live="polite"></div>
+          <label class="pr">$ <input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Comando"></label>
+        </div>
+        <div class="chips"><button data-c="whoami">whoami</button><button data-c="skills">skills</button><button data-c="exp">exp</button><button data-c="certs">certs</button><button data-c="contato">contato</button></div>
+      </div>
+    </section>
+
+    <section class="row" id="experiencia">
+      <p class="lab">Experiência</p>
+      <div class="bd">
+        <h2>Do campo ao servidor.</h2>
         <div class="list">
-          <article class="item ly"><b>1</b><div><small>produto</small><h3>Interface e API</h3></div><div><p>Respostas em streaming, estados de carregamento honestos e APIs versionadas por trás.</p><ul class="tags"><li>React</li><li>Next.js</li><li>ASP.NET Core</li><li>Spring Boot</li><li>SSE</li></ul></div></article>
-          <article class="item ly"><b>2</b><div><small>agentes</small><h3>Orquestração e harness</h3></div><div><p>Planejamento, chamadas de ferramentas, memória, guardrails e aprovação humana nas ações sensíveis.</p><ul class="tags"><li>tool use</li><li>MCP</li><li>multi-agente</li><li>guardrails</li><li>human-in-the-loop</li></ul></div></article>
-          <article class="item ly"><b>3</b><div><small>conhecimento</small><h3>RAG e dados</h3></div><div><p>Ingestão, chunking, embeddings e busca híbrida, com SQL como fonte da verdade e o contexto certo na hora certa.</p><ul class="tags"><li>embeddings</li><li>pgvector</li><li>busca híbrida</li><li>PostgreSQL</li><li>filas</li></ul></div></article>
-          <article class="item ly"><b>4</b><div><small>modelos</small><h3>Modelos e inferência</h3></div><div><p>Roteamento por custo e qualidade, cache de prompt, fallback entre provedores e saída estruturada validada.</p><ul class="tags"><li>Claude API</li><li>OpenAI</li><li>modelos abertos</li><li>JSON schema</li></ul></div></article>
-          <article class="item ly"><b>5</b><div><small>plataforma</small><h3>Infra e cloud</h3></div><div><p>Tudo como código, com deploy contínuo, escala sob demanda e observabilidade de ponta a ponta, inclusive o custo por requisição.</p><ul class="tags"><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>CI/CD</li><li>OpenTelemetry</li><li>AWS</li><li>Azure</li><li>GCP</li><li>Linux</li></ul></div></article>
+          <div class="item"><div><h3>Suporte técnico, redes e servidores</h3><p class="t">Zella Sistemas &amp; Labs Práticos<br>07/2026 – 10/2026</p></div><p>Apoio à manutenção de servidores, serviços de rede e infraestrutura. Conectividade, análise de tráfego, diagnóstico de falhas e segurança, com DNS, proxy, firewall, Linux e Windows Server.</p></div>
+          <div class="item"><div><h3>Auxiliar de almoxarifado e contabilidade</h3><p class="t">SAAE, Barra Bonita/SP<br>16 meses</p></div><p>Rotinas de apoio ao almoxarifado e às atividades administrativas, com organização e controle de materiais e documentos.</p></div>
+          <div class="item"><div><h3>Ajudante de eletricista</h3><p class="t">Bibi Eletricista, Barra Bonita/SP<br>12/2025 – 01/2026</p></div><p>Instalações e manutenção elétrica, passagem de cabos e montagem de eletrodutos, com uso de EPIs e procedimentos de segurança em campo.</p></div>
+          <div class="item"><div><h3>Automações e ferramentas de suporte</h3><p class="t">Projetos autônomos<br>mais de 1 ano</p></div><p>Scripts e rotinas em C# (.NET) e Java para automatizar tarefas e consultar bancos SQL Server e PostgreSQL.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="row" id="principios">
-      <p class="lab">Princípios</p>
+    <section class="row" id="codigo">
+      <p class="lab">GitHub</p>
       <div class="bd">
-        <h2>Regras que valem em qualquer projeto.</h2>
+        <h2>Código público.</h2>
+        <p class="lead">Os repositórios mais recentes, direto do GitHub.</p>
+        <div id="rps"><p id="rpm">Carregando repositórios…</p></div>
+        <a class="btn s" href="https://github.com/joaofantindev" target="_blank" rel="noopener noreferrer">Ver perfil @joaofantindev</a>
+      </div>
+    </section>
+
+    <section class="row" id="formacao">
+      <p class="lab">Formação</p>
+      <div class="bd">
+        <h2>Estudo contínuo.</h2>
         <div class="list">
-          <div class="item"><h3>Avalie antes de lançar</h3><p>Conjuntos de teste e evals rodando no CI. Mudar um prompt ou um modelo exige o mesmo rigor de mudar código.</p></div>
-          <div class="item"><h3>Observe tudo</h3><p>Traces de cada passo do agente, latência, erros e custo. O que não é medido não melhora.</p></div>
-          <div class="item"><h3>Seguro por padrão</h3><p>Menor privilégio para ferramentas, segredos fora do código e defesa contra prompt injection desde o desenho.</p></div>
+          <div class="item"><h3>Técnico em Desenvolvimento de Sistemas</h3><p>Etec Comendador João Rays (concluído)</p></div>
+          <div class="item"><h3>Introdução à Cibersegurança</h3><p>Cisco Networking Academy</p></div>
+          <div class="item"><h3>Introdução a Redes</h3><p>Cisco Networking Academy</p></div>
+          <div class="item"><h3>FDevs 2026, trilha Backend</h3><p>Upper Case</p></div>
+          <div class="item"><h3>Introdução ao Hacking e Pentest</h3><p>Solyd Offensive Security</p></div>
+          <div class="item"><h3>Análise de Tráfego e SOC</h3><p>Laboratórios práticos</p></div>
+          <!-- Complete com o nome do curso e o ano, se quiser -->
+          <div class="item"><h3>Barracred Conecta</h3><p>Certificado</p></div>
+          <div class="item"><h3>Inglês</h3><p>Intermediário (B1/B2)</p></div>
         </div>
       </div>
     </section>
@@ -159,13 +224,14 @@ footer{border-top:1px solid var(--tx);padding-top:28px}
     <section class="row" id="contato">
       <p class="lab">Contato</p>
       <div class="bd">
-        <h2>Tem um sistema de IA para tirar do papel?</h2>
-        <p class="lead">Conte o contexto e o que precisa funcionar. A conversa começa pelo problema, não pela ferramenta.</p>
+        <h2>Tem um servidor para manter ou um dispositivo para programar?</h2>
+        <p class="lead">Conte o contexto e o que precisa funcionar. Moro em Barra Bonita, SP, e atendo também à distância.</p>
         <div class="links">
           <a href="mailto:joaofantindev@gmail.com">E-mail <span>joaofantindev@gmail.com</span></a>
           <a href="https://www.linkedin.com/in/joao-pedro-70b08b318/" target="_blank" rel="noopener noreferrer">LinkedIn <span>joao-pedro</span></a>
           <a href="https://github.com/joaofantindev" target="_blank" rel="noopener noreferrer">GitHub <span>@joaofantindev</span></a>
-          <a href="https://wa.me/5514997085759" target="_blank" rel="noopener noreferrer">WhatsApp <span>mensagem direta</span></a>
+          <a href="https://wa.me/5514997085759" target="_blank" rel="noopener noreferrer">WhatsApp <span>+55 14 99708-5759</span></a>
+          <a href="Curriculo_Joao_Pedro_Fantin_Geral_final.pdf" target="_blank" rel="noopener">Currículo <span>PDF, 2 páginas</span></a>
         </div>
       </div>
     </section>
@@ -175,7 +241,7 @@ footer{border-top:1px solid var(--tx);padding-top:28px}
 <footer>
   <div class="wrap">
     <canvas id="wm" role="img" aria-label="Fantin"></canvas>
-    <div class="fb"><span>© 2026 Fantin Dev Sec. Build. Secure. Improve.</span><a href="#inicio">Voltar ao topo</a></div>
+    <div class="fb"><span>© 2026 João Pedro Fantin. Build. Secure. Improve.</span><a href="#inicio">Voltar ao topo</a></div>
   </div>
 </footer>
 
@@ -221,10 +287,10 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
       varying float vA;varying vec3 vC;
       float prof(float t){return t<uWP?mix(uRad.z,uRad.y,smoothstep(0.,1.,t/uWP)):mix(uRad.y,uRad.x,smoothstep(0.,1.,(t-uWP)/(1.-uWP)));}
       void main(){
-        float t=a.x,ty=a.w,sz=22.;vA=.3+.5*(1.-abs(t-uWP));vC=vec3(.65,.96,.61);
-        if(ty>1.5){t=fract(a.x+uT*.07*(.7+a.z*.6)-b*.0035);sz=75.*(1.-b/24.);vA=1.-b/24.;vC=vec3(.9,1.,.88);}
+        float t=a.x,ty=a.w,sz=22.;vA=.3+.5*(1.-abs(t-uWP));vC=vec3(1.,.18,.16);
+        if(ty>1.5){t=fract(a.x+uT*.07*(.7+a.z*.6)-b*.0035);sz=75.*(1.-b/24.);vA=1.-b/24.;vC=vec3(1.,.72,.68);}
         float r=prof(t);
-        if(ty>.5&&ty<1.5){r*=.8+.4*b;sz=36.;vA=.1+.9*pow(.5+.5*sin(uT*3.+a.z*40.),3.);vC=vec3(.95,1.,.93);}
+        if(ty>.5&&ty<1.5){r*=.8+.4*b;sz=36.;vA=.1+.9*pow(.5+.5*sin(uT*3.+a.z*40.),3.);vC=vec3(1.,.85,.8);}
         float ang=a.y+t*uTw+uT*.4;
         vec4 w=modelMatrix*vec4(cos(ang)*r,(t-.5)*11.,sin(ang)*r,1.);
         vec2 d=w.xy-uM;w.xy+=normalize(d+vec2(1e-4))*exp(-dot(d,d)/(uRe*uRe))*uRe*.45;
@@ -275,7 +341,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* Vector wordmark: letras sólidas viram contorno pontilhado dentro de um disco em volta do cursor,
    com três handles presos a uma grade e leitura de coordenadas (recriado em Canvas 2D) */
 (() => {
-  const cv = document.getElementById('wm'), x = cv.getContext('2d'), TXT = 'FANTIN', G = '#a6f59b', S = 110;
+  const cv = document.getElementById('wm'), x = cv.getContext('2d'), TXT = 'FANTIN', G = '#ff2e2e', S = 110;
   if (!x) return;
   let W, H, fs, dpr, fillC, lineC, tmpC, tg, R = 260, px = 0, py = 0, tx = 0, ty = 0, real = false, vis = false;
   const mk = () => { const c = document.createElement('canvas'); c.width = W * dpr; c.height = H * dpr; const q = c.getContext('2d'); q.scale(dpr, dpr); return [c, q]; };
@@ -338,6 +404,125 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   (function loop(now) { if (vis && !RM) draw(now); requestAnimationFrame(loop); })(0);
   addEventListener('resize', build);
   (document.fonts ? document.fonts.load('800 100px Archivo').catch(() => {}) : Promise.resolve()).then(build);
+})();
+
+/* Osciloscópio UART: transmite o texto em 8N1 e rola a forma de onda (recriado em Canvas 2D) */
+(() => {
+  const cv = document.getElementById('sc'), x = cv.getContext('2d'), ip = document.getElementById('sctx');
+  const CW = 28, BPS = 6, FL = 12, R = '#ff2e2e';
+  let W, H, dpr, vis = false, t0 = performance.now(), bits = [], fr = [];
+  function enc() {
+    const s = (ip.value.replace(/[^\x20-\x7e]/g, '?') || 'A').slice(0, 10);
+    bits = []; fr = [];
+    for (const ch of s) {
+      const c = ch.charCodeAt(0);
+      fr.push(`${ch === ' ' ? 'SP' : ch} 0x${c.toString(16).toUpperCase().padStart(2, '0')}`);
+      bits.push(0); for (let i = 0; i < 8; i++) bits.push((c >> i) & 1); bits.push(1, 1, 1);
+    }
+  }
+  function size() {
+    dpr = Math.min(devicePixelRatio, 2); W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+  }
+  function draw(now) {
+    const off = RM ? 0 : (now - t0) / 1000 * BPS, L = bits.length, cx = W * .3;
+    const hi = H * .3, lo = H * .62, n0 = Math.floor(off - cx / CW) - 1, n1 = Math.ceil(off + (W - cx) / CW) + 1;
+    x.setTransform(dpr, 0, 0, dpr, 0, 0); x.clearRect(0, 0, W, H);
+    x.font = '500 11px "Martian Mono", monospace'; x.textAlign = 'center';
+    const bx = n => cx + (n - off) * CW, bit = n => bits[((n % L) + L) % L];
+    x.strokeStyle = '#2b2b2b'; x.lineWidth = 1; x.setLineDash([2, 4]); x.beginPath();
+    for (let n = n0; n <= n1; n++) { x.moveTo(bx(n), 28); x.lineTo(bx(n), H - 34); }
+    x.stroke(); x.setLineDash([]);
+    x.strokeStyle = R; x.lineWidth = 2; x.lineJoin = 'miter'; x.beginPath();
+    for (let n = n0; n <= n1; n++) {
+      const y = bit(n) ? hi : lo, a = bx(n), b = bx(n + 1);
+      n === n0 ? x.moveTo(a, y) : x.lineTo(a, y); x.lineTo(b, y);
+    }
+    x.stroke();
+    for (let n = n0; n <= n1; n++) {
+      const k = ((n % L) + L) % L % FL, m = bx(n) + CW / 2;
+      x.fillStyle = k === 0 || k === 9 ? R : '#9b9b9b';
+      x.fillText(k === 0 ? 'S' : k === 9 ? 'P' : k < 9 ? 'D' + (k - 1) : '', m, 18);
+      if (k === 5) { const f = Math.floor((((n % L) + L) % L) / FL); x.fillStyle = '#f2f2f0'; x.fillText(fr[f] || '', m, H - 14); }
+    }
+    x.strokeStyle = '#f2f2f0'; x.lineWidth = 1; x.beginPath(); x.moveTo(cx, 0); x.lineTo(cx, H); x.stroke();
+    x.textAlign = 'left'; x.fillStyle = R; x.fillText('TX = ' + bit(Math.floor(off)), cx + 8, H * .5 + 4);
+  }
+  ip.addEventListener('input', () => { enc(); t0 = performance.now(); if (RM) draw(0); });
+  new IntersectionObserver(([e]) => { vis = e.isIntersecting; }).observe(cv);
+  addEventListener('resize', () => { size(); if (RM) draw(0); });
+  enc(); size();
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { if (RM) draw(0); });
+  (function loop(now) { if (vis && !RM) draw(now); requestAnimationFrame(loop); })(0);
+})();
+
+/* Terminal interativo */
+(() => {
+  const out = document.getElementById('out'), inp = document.getElementById('cmd'), hist = []; let hi = 0;
+  const D = {
+    help: 'comandos: whoami, skills, exp, certs, github, contato, clear\ntambém: ls, cat sobre.txt',
+    whoami: 'João Pedro Fantin, Barra Bonita/SP\nTécnico em Desenvolvimento de Sistemas (Etec Comendador João Rays)\nFoco: SysAdmin, firmware (C++/Python) e Ruby on Rails\nInglês B1/B2',
+    skills: 'infra     Linux, Windows Server, DNS, proxy, firewall, redes, Docker\nfirmware  C++, Python\nweb       Ruby on Rails, C# (.NET), Java, Git e GitHub\ndados     PostgreSQL, SQL Server',
+    exp: '07/2026-10/2026  Suporte técnico, redes e servidores (Zella)\n16 meses        Almoxarifado e contabilidade (SAAE)\n12/2025-01/2026  Ajudante de eletricista (Bibi Eletricista)\n+1 ano           Automações em C# e Java (autônomo)',
+    certs: 'Técnico em Desenvolvimento de Sistemas (Etec)\nIntrodução à Cibersegurança (Cisco)\nIntrodução a Redes (Cisco)\nFDevs 2026, trilha Backend (Upper Case)\nIntrodução ao Hacking e Pentest (Solyd)\nAnálise de Tráfego e SOC (labs práticos)\nBarracred Conecta',
+    github: 'github.com/joaofantindev',
+    contato: 'joaofantindev@gmail.com\n+55 14 99708-5759\nlinkedin.com/in/joao-pedro-70b08b318'
+  };
+  D.ls = 'sobre.txt  skills  exp  certs  github  contato'; D['cat sobre.txt'] = D.whoami;
+  const add = (t, c) => { const d = document.createElement('div'); if (c) d.className = c; d.textContent = t; out.appendChild(d); out.scrollTop = out.scrollHeight; };
+  function run(v) {
+    v = v.trim().replace(/\s+/g, ' '); if (!v) return;
+    add('$ ' + v, 'c'); hist.push(v); hi = hist.length;
+    if (v === 'clear') out.textContent = '';
+    else add(D[v.toLowerCase()] || `comando não encontrado: ${v}. Digite help.`);
+  }
+  inp.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { run(inp.value); inp.value = ''; }
+    else if (e.key === 'ArrowUp' && hist.length) { hi = Math.max(0, hi - 1); inp.value = hist[hi]; e.preventDefault(); }
+    else if (e.key === 'ArrowDown') { hi = Math.min(hist.length, hi + 1); inp.value = hist[hi] || ''; e.preventDefault(); }
+  });
+  document.querySelectorAll('.chips button').forEach(b => b.addEventListener('click', () => run(b.dataset.c)));
+  add('Bem-vindo. Digite help para ver os comandos.', 'c'); add(D.whoami);
+})();
+
+/* Repositórios do GitHub, buscados ao vivo e guardados na sessão */
+(async () => {
+  const box = document.getElementById('rps'), msg = document.getElementById('rpm');
+  try {
+    let d = JSON.parse(sessionStorage.getItem('gh') || 'null');
+    if (!d) {
+      const r = await fetch('https://api.github.com/users/joaofantindev/repos?per_page=100&sort=pushed');
+      if (!r.ok) throw 0;
+      d = (await r.json()).filter(p => !p.fork).map(p => ({ n: p.name, u: p.html_url, d: p.description, l: p.language, s: p.stargazers_count, p: p.pushed_at }));
+      sessionStorage.setItem('gh', JSON.stringify(d));
+    }
+    d = d.sort((a, b) => b.p.localeCompare(a.p)).slice(0, 6);
+    if (!d.length) { msg.textContent = 'Nenhum repositório público por enquanto.'; return; }
+    msg.remove();
+    d.forEach(p => {
+      const a = document.createElement('a'); a.className = 'rp hv'; a.href = p.u; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      const b = document.createElement('b'), s = document.createElement('span'), m = document.createElement('small');
+      b.textContent = p.n; s.textContent = p.d || 'Sem descrição.'; m.textContent = [p.l, p.s ? '★ ' + p.s : ''].filter(Boolean).join('  ');
+      a.append(b, s, m); box.appendChild(a);
+    });
+  } catch (e) { msg.textContent = 'Não foi possível carregar agora. Use o botão abaixo para abrir o GitHub.'; }
+})();
+
+/* Embaralhar texto ao passar o mouse nos contatos */
+(() => {
+  if (RM) return;
+  const CH = 'abcdefghijklmnopqrstuvwxyz0123456789@._-+/';
+  document.querySelectorAll('.links a').forEach(a => {
+    const s = a.querySelector('span'), fin = s.textContent; let id;
+    const go = () => {
+      clearInterval(id); let i = 0;
+      id = setInterval(() => {
+        s.textContent = fin.split('').map((c, k) => k < i || c === ' ' ? c : CH[Math.random() * CH.length | 0]).join('');
+        if ((i += 1.2) >= fin.length) { clearInterval(id); s.textContent = fin; }
+      }, 30);
+    };
+    a.addEventListener('mouseenter', go); a.addEventListener('focus', go);
+  });
 })();
 </script>
 </body>
