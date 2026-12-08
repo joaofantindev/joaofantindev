@@ -4,9 +4,9 @@
 
 # João Fantin
 
-**Backend Engineering · Automation · Infrastructure**
+**Ruby on Rails · .NET · Firmware Engineering · Systems Administration**
 
-*Building systems, exploring technology, and solving problems through code.*
+*Building software, working close to hardware, and understanding systems from the inside out.*
 
 </div>
 
@@ -14,54 +14,61 @@
 
 ## About Me
 
-I'm a software developer focused on backend engineering, system architecture, automation, and infrastructure.
+I'm a developer focused on backend engineering, system development, firmware, and infrastructure.
 
-I enjoy understanding how things work under the hood, from application logic and database design to networking, Linux environments, and distributed systems.
+I work with different layers of technology, from web applications and APIs to embedded systems, hardware programming, Linux environments, and server administration.
 
-My approach to software development is centered around writing clean, maintainable code, understanding the problem before choosing the technology, and building solutions that are reliable beyond the development environment.
+I enjoy understanding how things work under the hood, exploring low-level programming, working with microcontrollers, managing systems, and building practical software solutions.
 
-I'm constantly exploring new technologies, improving my engineering skills, and learning how to integrate automation and AI into modern software development workflows.
+My approach is centered around understanding the problem, choosing the right tools, and developing reliable solutions that work beyond the development environment.
+
+I'm constantly exploring new technologies, improving my engineering skills, and expanding my knowledge across software, hardware, and infrastructure.
 
 **Areas of Interest**
-- Backend Engineering & API Development
-- Software Architecture & Design Patterns
-- Database Design & Optimization
-- Automation & Distributed Systems
-- Linux, Networking & Infrastructure
-- Cybersecurity & System Security
-- Cloud Computing & Containerization
+- Backend Development with Ruby on Rails & .NET
+- Software Architecture & API Development
+- Firmware Engineering & Embedded Systems
+- Arduino, C++ & Microcontrollers
+- Linux & Windows Server Administration
+- Networking, Infrastructure & System Security
+- Docker, Virtualization & Automation
+- Cybersecurity & Low-Level Programming
 
 ---
 
 ## Technology Stack
 
 ### Backend Development
-![Node.js](https://skillicons.dev/icons?i=nodejs,ts,js,python,dotnet,cs)
+![Backend](https://skillicons.dev/icons?i=ruby,rails,dotnet,cs,python,nodejs,ts)
+
+### Firmware & Embedded Systems
+![Embedded](https://skillicons.dev/icons?i=cpp,c,arduino,raspberrypi,python)
 
 ### Databases & Data Management
-![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite)
 
-### Infrastructure & DevOps
-![Infrastructure](https://skillicons.dev/icons?i=docker,kubernetes,linux,windows,bash,nginx,githubactions)
+### Systems Administration & Infrastructure
+![Infrastructure](https://skillicons.dev/icons?i=linux,windows,docker,kubernetes,bash,powershell,nginx)
 
 ### Development Tools
-![Tools](https://skillicons.dev/icons?i=git,github,vscode)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)
 
 ---
 
 ## Engineering Mindset
 
-I believe good software engineering goes beyond knowing programming languages.
+I believe good engineering goes beyond knowing programming languages.
 
-It's about understanding the entire environment where software lives:
+It's about understanding the entire environment where software and hardware operate:
 
-- **Architecture:** Designing systems that are maintainable and scalable.
-- **Performance:** Understanding bottlenecks and optimizing where it matters.
-- **Security:** Building with security in mind from the beginning.
-- **Infrastructure:** Understanding deployment, containers, networking, and Linux.
-- **Automation:** Eliminating repetitive work through intelligent tooling.
+- **Software Engineering:** Building maintainable applications, APIs, and backend systems.
+- **Firmware:** Understanding hardware, microcontrollers, memory, and low-level programming.
+- **Systems Administration:** Managing servers, operating systems, users, permissions, and services.
+- **Infrastructure:** Working with networking, containers, virtualization, and deployment.
+- **Security:** Understanding vulnerabilities and building systems with security in mind.
+- **Automation:** Eliminating repetitive tasks through scripting and practical tooling.
 
-My goal is to become a well-rounded engineer capable of working across the entire software lifecycle.
+My goal is to become a well-rounded systems engineer capable of working across software, hardware, and infrastructure.
 
 ---
 
