@@ -55,22 +55,6 @@ I'm constantly exploring new technologies, improving my engineering skills, and 
 
 ---
 
-## Engineering Mindset
-
-I believe good engineering goes beyond knowing programming languages.
-
-It's about understanding the entire environment where software and hardware operate:
-
-- **Software Engineering:** Building maintainable applications, APIs, and backend systems.
-- **Firmware:** Understanding hardware, microcontrollers, memory, and low-level programming.
-- **Systems Administration:** Managing servers, operating systems, users, permissions, and services.
-- **Infrastructure:** Working with networking, containers, virtualization, and deployment.
-- **Security:** Understanding vulnerabilities and building systems with security in mind.
-- **Automation:** Eliminating repetitive tasks through scripting and practical tooling.
-
-My goal is to become a well-rounded systems engineer capable of working across software, hardware, and infrastructure.
-
----
 
 ## GitHub Statistics
 
@@ -80,23 +64,9 @@ My goal is to become a well-rounded systems engineer capable of working across s
 
 <br>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=joaofantindev&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaofantindev&layout=compact&theme=github_dark&hide_border=true"/>
-
 <br><br>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=joaofantindev&theme=github-dark-blue&hide_border=true"/>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=joaofantindev&theme=github-compact&hide_border=true&area=true"/>
 
 </div>
 
